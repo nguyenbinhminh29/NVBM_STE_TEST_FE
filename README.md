@@ -62,7 +62,7 @@ src/
 ## 🚦 Hướng Dẫn Khởi Chạy
 
 ### Cài đặt thư viện
-Yêu cầu hệ thống đã cài Node.js v18+. Tại thư mục `Projects_FE`:
+Yêu cầu hệ thống đã cài Node.js v18+. **Tại thư mục gốc:**
 
 ```bash
 npm install
